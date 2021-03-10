@@ -1,6 +1,3 @@
-#Index
-[[_TOC_]]
-
 # 1. Introduction
 This page will tell you how to install the dependency of this project.
 
